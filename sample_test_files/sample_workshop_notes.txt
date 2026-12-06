@@ -1,0 +1,21 @@
+Event: AI & Cloud Documentation Workshop
+Date: 2026-12-10
+Location: Auditorium A
+Organiser: Engineering & Documentation Team
+Registered: 45
+Attended: 39
+
+Session Notes:
+- Opening keynote started on time at 10:00 AM.
+- Hands-on lab on structured prompting lasted 60 minutes.
+- Wifi dropped briefly for 5 minutes during the Q&A segment, resolved quickly.
+- 36 participants completed the final structured report exercise.
+
+Participant Feedback:
+- "Very practical and well-paced session."
+- "Would appreciate downloadable prompt templates."
+- "Live verification demo was the highlight."
+
+Outcomes:
+- 36 participants completed the final structured report exercise.
+- Department agreed to adopt the verified template for monthly event reporting.
