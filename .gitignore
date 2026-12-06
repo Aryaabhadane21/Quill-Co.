@@ -1,0 +1,23 @@
+# Environment secrets
+.env
+backend/.env
+
+# Dependencies
+node_modules/
+backend/.venv/
+.venv/
+
+# Build & caches
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local runtime storage
+backend/app/storage/*.db
+backend/app/storage/pdfs/
+backend/app/storage/uploads/
+backend/app/storage/settings.json
+
+# OS files
+.DS_Store
