@@ -40,7 +40,7 @@ export const OverviewPage: React.FC<OverviewPageProps> = ({ onNavigate, onOpenRe
             Quill &amp; Co. Studio
           </p>
           <h1 className="font-editorial text-3xl md:text-4xl font-semibold text-[#292D29] tracking-tight">
-            Good morning. Let&apos;s put your work into words.
+            Welcome back. Let&apos;s put your work into words.
           </h1>
           <p className="mt-2 text-[#77756D] text-base max-w-2xl">
             Your workspace for thoughtful, accurate and professional documentation.
